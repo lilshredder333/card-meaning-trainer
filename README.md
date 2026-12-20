@@ -1,0 +1,1 @@
+# card-meaning-trainer
